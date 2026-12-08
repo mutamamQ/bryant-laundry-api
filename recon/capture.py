@@ -1,6 +1,7 @@
 import asyncio,json,sys,urllib.request,websockets
 # attach to each visible tab, reload, log network requests+responses
-OUT='/home/mct/Documents/coding/laundry/recon/net_%s.json'
+import os
+OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'net_%s.json')
 async def cap(t,secs):
     reqs={};log=[]
     async with websockets.connect(t['webSocketDebuggerUrl'],max_size=2**28) as ws:
