@@ -7,4 +7,4 @@ Logs machine status from Bryant University's public laundry trackers (laundrycon
 - ws_logger.py: live websocket logger, every status change (cycle start/end) to data/ws_changes.csv
 - recon/history_probe.md: which endpoints expose history (only the peak-times aggregate is public)
 
-Python stdlib + websockets. Output goes to data/ (not committed).
+Python stdlib + websockets. Output goes to data/ 
